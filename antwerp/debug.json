@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T00:51:25.682Z",
+  "generatedAt": "2026-11-29T01:09:38.223Z",
   "topLevelKeys": [
     "Succesvol",
     "AquoMetadataLijst",
@@ -47,32 +47,32 @@
       "top5ByFreshness": [
         {
           "code": "bommenede",
-          "ts": "2026-11-29T01:20:00.000+01:00",
-          "ageHours": 1,
+          "ts": "2026-11-29T01:40:00.000+01:00",
+          "ageHours": 0,
           "distKm": 9
         },
         {
           "code": "bommenede",
-          "ts": "2026-11-29T01:20:00.000+01:00",
-          "ageHours": 1,
+          "ts": "2026-11-29T01:40:00.000+01:00",
+          "ageHours": 0,
           "distKm": 9
         },
         {
           "code": "plaatvanoudetonge.oost",
-          "ts": "2026-11-29T01:20:00.000+01:00",
-          "ageHours": 1,
+          "ts": "2026-11-29T01:40:00.000+01:00",
+          "ageHours": 0,
           "distKm": 22
         },
         {
           "code": "plaatvanoudetonge.oost",
-          "ts": "2026-11-29T01:20:00.000+01:00",
-          "ageHours": 1,
+          "ts": "2026-11-29T01:40:00.000+01:00",
+          "ageHours": 0,
           "distKm": 22
         },
         {
           "code": "scharendijke.diepeput",
           "ts": "2026-10-14T10:38:00.000+01:00",
-          "ageHours": 1095,
+          "ageHours": 1096,
           "distKm": 0
         }
       ]
@@ -83,20 +83,20 @@
       "top5ByFreshness": [
         {
           "code": "brouwersdam.brouwershavensegat.2",
-          "ts": "2026-11-29T01:20:00.000+01:00",
-          "ageHours": 1,
+          "ts": "2026-11-29T01:40:00.000+01:00",
+          "ageHours": 0,
           "distKm": 15
         },
         {
           "code": "brouwersdam.brouwershavensegat.2",
-          "ts": "2026-11-29T01:20:00.000+01:00",
-          "ageHours": 1,
+          "ts": "2026-11-29T01:40:00.000+01:00",
+          "ageHours": 0,
           "distKm": 15
         },
         {
           "code": "scharendijke.diepeput",
           "ts": "2026-10-14T10:38:00.000+01:00",
-          "ageHours": 1095,
+          "ageHours": 1096,
           "distKm": 1
         },
         {
@@ -119,8 +119,8 @@
       "top5ByFreshness": [
         {
           "code": "kamperland.schotsman",
-          "ts": "2026-11-29T01:20:00.000+01:00",
-          "ageHours": 1,
+          "ts": "2026-11-29T01:40:00.000+01:00",
+          "ageHours": 0,
           "distKm": 3
         },
         {
@@ -155,14 +155,14 @@
       "top5ByFreshness": [
         {
           "code": "marollegat",
-          "ts": "2026-11-29T01:20:00.000+01:00",
-          "ageHours": 1,
+          "ts": "2026-11-29T01:40:00.000+01:00",
+          "ageHours": 0,
           "distKm": 5
         },
         {
           "code": "marollegat",
-          "ts": "2026-11-29T01:20:00.000+01:00",
-          "ageHours": 1,
+          "ts": "2026-11-29T01:40:00.000+01:00",
+          "ageHours": 0,
           "distKm": 5
         },
         {
@@ -173,13 +173,13 @@
         },
         {
           "code": "bruinisse.krammersluis.oosterschelde.1",
-          "ts": "2026-11-29T01:30:00.000+01:00",
+          "ts": "2026-11-29T01:40:00.000+01:00",
           "ageHours": 0,
           "distKm": 16
         },
         {
           "code": "bruinisse.krammersluis.oosterschelde.1",
-          "ts": "2026-11-29T01:30:00.000+01:00",
+          "ts": "2026-11-29T01:40:00.000+01:00",
           "ageHours": 0,
           "distKm": 16
         }
