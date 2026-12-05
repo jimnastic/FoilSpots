@@ -266,6 +266,13 @@
       <button data-v="advanced">Advanced</button>
     </div>
   </div>
+  <div class="fg">
+    <label>Show</label>
+    <div class="brow" id="fv">
+      <button data-v="all">All spots</button>
+      <button data-v="favs">★ Favorites</button>
+    </div>
+  </div>
   <div class="fg fg-cta">
     <button class="filters-cta" onclick="openLogForm()">+ Log my session</button>
   </div>
@@ -359,7 +366,7 @@ const RANGES = {
 };
 
 // ── Prefs ──────────────────────────────────────────────────────
-let prefs = { water:'all', area:'all', days:'all', skill:'intermediate' };
+let prefs = { water:'all', area:'all', days:'all', skill:'intermediate', show:'all' };
 let savedPrefs = {};
 try { savedPrefs = JSON.parse(localStorage.getItem('fs-prefs')||'{}'); } catch(e){}
 Object.assign(prefs, savedPrefs);
@@ -386,8 +393,8 @@ function detectAreaFromGPS() {
 }
 
 function initFilters() {
-  setBtn('fw', prefs.water); setBtn('fa', prefs.area); setBtn('fd', prefs.days); setBtn('fs', prefs.skill);
-  [['fw','water'],['fa','area'],['fd','days'],['fs','skill']].forEach(([gid,key]) => {
+  setBtn('fw', prefs.water); setBtn('fa', prefs.area); setBtn('fd', prefs.days); setBtn('fs', prefs.skill); setBtn('fv', prefs.show);
+  [['fw','water'],['fa','area'],['fd','days'],['fs','skill'],['fv','show']].forEach(([gid,key]) => {
     document.getElementById(gid).querySelectorAll('button').forEach(btn => {
       btn.addEventListener('click', () => {
         prefs[key] = btn.dataset.v;
@@ -607,7 +614,7 @@ function fixStickyTop() {
 // ── Build grid ─────────────────────────────────────────────────
 function buildGrid() {
   const days = getDays();
-  let h = `<div class="gwrap"><table id="g">`;
+  let h = `<div class="gwrap"><div id="fav-empty" style="display:none;padding:14px 20px;font-size:13px;color:var(--muted)">No favorites match the current filters. Click the ☆ at the top of a spot's column to add one.</div><table id="g">`;
 
   // Sort: starred spots first, then by skill within each group
   const SKILL_SORT = {beginner:0, intermediate:1, advanced:2};
@@ -662,10 +669,14 @@ function applyFilters() {
   document.querySelectorAll('#g thead th[data-sid]').forEach(th => {
     const show = (prefs.area==='all'||th.dataset.area===prefs.area)
               && (prefs.water==='all'||th.dataset.water===prefs.water)
-              && (SKILL_RANK[th.dataset.skill]??0) <= skillRank;
+              && (SKILL_RANK[th.dataset.skill]??0) <= skillRank
+              && (prefs.show !== 'favs' || isStarred(th.dataset.sid));
     th.style.display = show?'':'none';
     document.querySelectorAll(`#g td[data-sid="${th.dataset.sid}"]`).forEach(td=>td.style.display=show?'':'none');
   });
+
+  const emptyEl = document.getElementById('fav-empty');
+  if (emptyEl) emptyEl.style.display = (prefs.show === 'favs' && ![...document.querySelectorAll('#g thead th[data-sid]')].some(th => th.style.display !== 'none')) ? 'block' : 'none';
 
   document.querySelectorAll('#g tbody tr').forEach(tr => {
     tr.style.display = (prefs.days==='all'||tr.dataset.wkd==='true')?'':'none';
