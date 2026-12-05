@@ -82,7 +82,9 @@ const out = vm.runInContext(`(() => {
       days: [], weekendHours: {}
     };
     if (!sd) { rec.error = 'no forecast data'; return rec; }
+    if (!rec.eligible) return rec;            // keep the file small: advanced spots listed without forecasts
     __days.forEach(d => {
+      if (!(d.weekend || d.i === 0)) return;  // the weekly email only needs today + weekend days
       const sum = daySum(sd, d.i);
       if (!sum) { rec.days.push({ date: d.date, st: 'no-data' }); return; }
       const rv = rateCell(sp, sum, __skill);
@@ -91,7 +93,7 @@ const out = vm.runInContext(`(() => {
         gust: rv.gust, dir: rv.dir, dirDeg: rv.dirDeg, adjApplied: rv.appliedAdj, peak: hourLabel(sum.hour),
         uncertain: rv.uncertain, spread: rv.spread, models: sum.models.map(mlabel), reason: rv.reason
       });
-      if ((d.weekend || d.i === 0) && rec.eligible) {
+      {
         const det = getHourlyDetail(sp, d.i);
         rec.weekendHours[d.date] = det.hours.map(h => ({ t: h.label, kn: h.adj, dirDeg: h.dirDeg, st: h.st }));
       }
@@ -102,7 +104,7 @@ const out = vm.runInContext(`(() => {
     generatedAt: new Date().toISOString(), sydneyToday: __days[0].date, skill: __skill,
     ratingRanges: RANGES[__skill], statusBasis: FORECAST_CONFIG.statusBasis, uncertainKn: FORECAST_CONFIG.uncertainKn,
     models: FORECAST_CONFIG.models.map(mlabel),
-    notes: 'kn = adjusted wind (model mean of 9am-7pm peaks, plus the spot adj/dirAdj); range = min-max across models, adjusted; gust = mean of model peak gusts; weekendHours only for weekend days and today.',
+    notes: 'Per-spot days[] hold today and weekend days only (match by date); eligible spots only. kn = adjusted wind (model mean of 9am-7pm peaks, plus the spot adj/dirAdj); range = min-max across models, adjusted; gust = mean of model peak gusts; weekendHours only for weekend days and today.',
     days: __days, spots
   };
 })()`, ctx);
