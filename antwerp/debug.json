@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T08:06:28.070Z",
+  "generatedAt": "2026-12-11T01:50:26.289Z",
   "topLevelKeys": [
     "Succesvol",
     "AquoMetadataLijst",
@@ -47,69 +47,69 @@
       "top5ByFreshness": [
         {
           "code": "bommenede",
-          "ts": "2026-12-10T08:40:00.000+01:00",
+          "ts": "2026-12-11T02:30:00.000+01:00",
           "ageHours": 0,
           "distKm": 9
         },
         {
           "code": "bommenede",
-          "ts": "2026-12-10T08:40:00.000+01:00",
+          "ts": "2026-12-11T02:30:00.000+01:00",
           "ageHours": 0,
           "distKm": 9
         },
         {
           "code": "plaatvanoudetonge.oost",
-          "ts": "2026-12-10T08:40:00.000+01:00",
-          "ageHours": 0,
+          "ts": "2026-12-11T02:20:00.000+01:00",
+          "ageHours": 1,
           "distKm": 22
         },
         {
           "code": "plaatvanoudetonge.oost",
-          "ts": "2026-12-10T08:40:00.000+01:00",
-          "ageHours": 0,
+          "ts": "2026-12-11T02:20:00.000+01:00",
+          "ageHours": 1,
           "distKm": 22
         },
         {
           "code": "scharendijke.diepeput",
           "ts": "2026-10-14T10:38:00.000+01:00",
-          "ageHours": 1366,
+          "ageHours": 1384,
           "distKm": 0
         }
       ]
     },
     "brouwersdam-sea": {
       "candidatesTried": 25,
-      "seriesReturned": 3299,
+      "seriesReturned": 3303,
       "top5ByFreshness": [
         {
           "code": "brouwersdam.brouwershavensegat.8",
-          "ts": "2026-12-10T08:40:00.000+01:00",
-          "ageHours": 0,
+          "ts": "2026-12-11T02:20:00.000+01:00",
+          "ageHours": 1,
           "distKm": 2
         },
         {
           "code": "brouwersdam.brouwershavensegat.8",
-          "ts": "2026-12-10T08:40:00.000+01:00",
-          "ageHours": 0,
+          "ts": "2026-12-11T02:20:00.000+01:00",
+          "ageHours": 1,
           "distKm": 2
         },
         {
           "code": "brouwersdam.brouwershavensegat.2",
-          "ts": "2026-12-10T08:40:00.000+01:00",
-          "ageHours": 0,
+          "ts": "2026-12-10T17:20:00.000+01:00",
+          "ageHours": 10,
           "distKm": 15
         },
         {
           "code": "brouwersdam.brouwershavensegat.2",
-          "ts": "2026-12-10T08:40:00.000+01:00",
-          "ageHours": 0,
+          "ts": "2026-12-10T17:20:00.000+01:00",
+          "ageHours": 10,
           "distKm": 15
         },
         {
-          "code": "scharendijke.diepeput",
-          "ts": "2026-10-14T10:38:00.000+01:00",
-          "ageHours": 1366,
-          "distKm": 1
+          "code": "brouwersdam.brouwershavensegat.2",
+          "ts": "2026-12-11T02:20:00.000+01:00",
+          "ageHours": 1,
+          "distKm": 15
         }
       ]
     },
@@ -119,32 +119,32 @@
       "top5ByFreshness": [
         {
           "code": "kamperland.schotsman",
-          "ts": "2026-12-10T08:40:00.000+01:00",
-          "ageHours": 0,
+          "ts": "2026-12-11T02:20:00.000+01:00",
+          "ageHours": 1,
           "distKm": 3
         },
         {
           "code": "wissenkerke",
           "ts": "2026-09-30T09:00:00.000+01:00",
-          "ageHours": 1704,
+          "ageHours": 1722,
           "distKm": 3
         },
         {
           "code": "kamperland.schotsman",
           "ts": "2026-08-20T11:00:00.000+01:00",
-          "ageHours": 2686,
+          "ageHours": 2704,
           "distKm": 3
         },
         {
           "code": "kamperland.schotsman",
           "ts": "2023-11-22T08:20:00.000+01:00",
-          "ageHours": 26737,
+          "ageHours": 26755,
           "distKm": 3
         },
         {
           "code": "kamperland.schotsman",
           "ts": "2023-11-22T08:10:00.000+01:00",
-          "ageHours": 26737,
+          "ageHours": 26755,
           "distKm": 3
         }
       ]
@@ -155,31 +155,31 @@
       "top5ByFreshness": [
         {
           "code": "marollegat",
-          "ts": "2026-12-10T08:40:00.000+01:00",
-          "ageHours": 0,
+          "ts": "2026-12-11T02:20:00.000+01:00",
+          "ageHours": 1,
           "distKm": 5
         },
         {
           "code": "marollegat",
-          "ts": "2026-12-10T08:40:00.000+01:00",
-          "ageHours": 0,
+          "ts": "2026-12-11T02:20:00.000+01:00",
+          "ageHours": 1,
           "distKm": 5
         },
         {
           "code": "bruinisse.krammersluis.oosterschelde.1",
-          "ts": "2026-12-10T08:40:00.000+01:00",
+          "ts": "2026-12-11T02:30:00.000+01:00",
           "ageHours": 0,
           "distKm": 16
         },
         {
           "code": "bruinisse.krammersluis.oosterschelde.1",
-          "ts": "2026-12-10T08:40:00.000+01:00",
+          "ts": "2026-12-11T02:30:00.000+01:00",
           "ageHours": 0,
           "distKm": 16
         },
         {
           "code": "bruinisse.krammersluis.oosterschelde.1",
-          "ts": "2026-12-10T08:40:00.000+01:00",
+          "ts": "2026-12-11T02:30:00.000+01:00",
           "ageHours": 0,
           "distKm": 16
         }
