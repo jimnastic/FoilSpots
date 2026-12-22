@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T06:15:08.725Z",
+  "generatedAt": "2026-12-22T06:41:10.125Z",
   "topLevelKeys": [
     "Succesvol",
     "AquoMetadataLijst",
@@ -47,26 +47,26 @@
       "top5ByFreshness": [
         {
           "code": "bommenede",
-          "ts": "2026-12-22T06:50:00.000+01:00",
-          "ageHours": 0,
+          "ts": "2026-12-22T07:10:00.000+01:00",
+          "ageHours": 1,
           "distKm": 9
         },
         {
           "code": "bommenede",
-          "ts": "2026-12-22T06:50:00.000+01:00",
-          "ageHours": 0,
+          "ts": "2026-12-22T07:10:00.000+01:00",
+          "ageHours": 1,
           "distKm": 9
         },
         {
           "code": "plaatvanoudetonge.oost",
-          "ts": "2026-12-22T06:50:00.000+01:00",
-          "ageHours": 0,
+          "ts": "2026-12-22T07:10:00.000+01:00",
+          "ageHours": 1,
           "distKm": 22
         },
         {
           "code": "plaatvanoudetonge.oost",
-          "ts": "2026-12-22T06:50:00.000+01:00",
-          "ageHours": 0,
+          "ts": "2026-12-22T07:10:00.000+01:00",
+          "ageHours": 1,
           "distKm": 22
         },
         {
@@ -83,26 +83,26 @@
       "top5ByFreshness": [
         {
           "code": "brouwersdam.brouwershavensegat.8",
-          "ts": "2026-12-22T06:50:00.000+01:00",
-          "ageHours": 0,
+          "ts": "2026-12-22T07:10:00.000+01:00",
+          "ageHours": 1,
           "distKm": 2
         },
         {
           "code": "brouwersdam.brouwershavensegat.8",
-          "ts": "2026-12-22T06:50:00.000+01:00",
-          "ageHours": 0,
+          "ts": "2026-12-22T07:10:00.000+01:00",
+          "ageHours": 1,
           "distKm": 2
         },
         {
           "code": "brouwersdam.brouwershavensegat.2",
-          "ts": "2026-12-22T06:50:00.000+01:00",
-          "ageHours": 0,
+          "ts": "2026-12-22T07:10:00.000+01:00",
+          "ageHours": 1,
           "distKm": 15
         },
         {
           "code": "brouwersdam.brouwershavensegat.2",
-          "ts": "2026-12-22T06:50:00.000+01:00",
-          "ageHours": 0,
+          "ts": "2026-12-22T07:10:00.000+01:00",
+          "ageHours": 1,
           "distKm": 15
         },
         {
@@ -119,20 +119,20 @@
       "top5ByFreshness": [
         {
           "code": "kamperland.schotsman",
-          "ts": "2026-12-22T06:50:00.000+01:00",
+          "ts": "2026-12-22T07:20:00.000+01:00",
           "ageHours": 0,
           "distKm": 3
         },
         {
           "code": "wissenkerke",
           "ts": "2026-12-09T09:52:00.000+01:00",
-          "ageHours": 309,
+          "ageHours": 310,
           "distKm": 3
         },
         {
           "code": "kamperland.schotsman",
           "ts": "2026-08-20T11:00:00.000+01:00",
-          "ageHours": 2972,
+          "ageHours": 2973,
           "distKm": 3
         },
         {
@@ -144,7 +144,7 @@
         {
           "code": "kamperland.schotsman",
           "ts": "2023-11-22T08:10:00.000+01:00",
-          "ageHours": 27023,
+          "ageHours": 27024,
           "distKm": 3
         }
       ]
@@ -155,31 +155,31 @@
       "top5ByFreshness": [
         {
           "code": "marollegat",
-          "ts": "2026-12-22T06:50:00.000+01:00",
+          "ts": "2026-12-22T07:20:00.000+01:00",
           "ageHours": 0,
           "distKm": 5
         },
         {
           "code": "marollegat",
-          "ts": "2026-12-22T06:50:00.000+01:00",
+          "ts": "2026-12-22T07:20:00.000+01:00",
           "ageHours": 0,
           "distKm": 5
         },
         {
           "code": "bruinisse.krammersluis.oosterschelde.1",
-          "ts": "2026-12-22T06:50:00.000+01:00",
+          "ts": "2026-12-22T07:20:00.000+01:00",
           "ageHours": 0,
           "distKm": 16
         },
         {
           "code": "bruinisse.krammersluis.oosterschelde.1",
-          "ts": "2026-12-22T06:50:00.000+01:00",
+          "ts": "2026-12-22T07:20:00.000+01:00",
           "ageHours": 0,
           "distKm": 16
         },
         {
           "code": "bruinisse.krammersluis.oosterschelde.1",
-          "ts": "2026-12-22T06:50:00.000+01:00",
+          "ts": "2026-12-22T07:20:00.000+01:00",
           "ageHours": 0,
           "distKm": 16
         }
