@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-22T12:12:16.715Z",
+  "generatedAt": "2026-12-22T12:36:48.951Z",
   "spots": {
     "brouwersdam-lake": {
       "waterTempC": 6.8,
-      "ts": "2026-12-22T12:40:00.000+01:00",
+      "ts": "2026-12-22T13:10:00.000+01:00",
       "stationCode": "bommenede",
       "stationName": "Bommenede"
     },
     "brouwersdam-sea": {
       "waterTempC": 8,
-      "ts": "2026-12-22T12:40:00.000+01:00",
+      "ts": "2026-12-22T13:10:00.000+01:00",
       "stationCode": "brouwersdam.brouwershavensegat.8",
       "stationName": "Brouwersdam Brouwershavense Gat 8"
     },
     "veerse-meer": {
       "waterTempC": 7.1,
-      "ts": "2026-12-22T12:50:00.000+01:00",
+      "ts": "2026-12-22T13:10:00.000+01:00",
       "stationCode": "kamperland.schotsman",
       "stationName": "Kamperland, Schotsman"
     },
     "oesterdam": {
       "waterTempC": 6.9,
-      "ts": "2026-12-22T12:50:00.000+01:00",
+      "ts": "2026-12-22T13:10:00.000+01:00",
       "stationCode": "marollegat",
       "stationName": "Marollegat"
     }
